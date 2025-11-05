@@ -1,0 +1,248 @@
+{
+  "root": {
+    "id": 0,
+    "name": "root",
+    "isDir":true
+  },
+  "data": [
+    {
+      "id": "1",
+      "name": "public",
+      "isFolder": true,
+      "children": [
+        {
+          "id": "2",
+          "name": "index.html",
+          "isFolder": false,
+          "children": []
+        },
+        {
+          "id": "3",
+          "name": "favicon.ico",
+          "isFolder": false,
+          "children": []
+        },
+        {
+          "id": "4",
+          "name": "logo.png",
+          "isFolder": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "src",
+      "isFolder": true,
+      "children": [
+        {
+          "id": "6",
+          "name": "assets",
+          "isFolder": true,
+          "children": [
+            {
+              "id": "7",
+              "name": "images",
+              "isFolder": true,
+              "children": []
+            },
+            {
+              "id": "8",
+              "name": "icons",
+              "isFolder": true,
+              "children": []
+            },
+            {
+              "id": "9",
+              "name": "fonts",
+              "isFolder": true,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "10",
+          "name": "components",
+          "isFolder": true,
+          "children": [
+            {
+              "id": "11",
+              "name": "Header.js",
+              "isFolder": false,
+              "children": []
+            },
+            {
+              "id": "12",
+              "name": "Footer.js",
+              "isFolder": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "13",
+          "name": "pages",
+          "isFolder": true,
+          "children": [
+            {
+              "id": "14",
+              "name": "Home.js",
+              "isFolder": false,
+              "children": []
+            },
+            {
+              "id": "15",
+              "name": "About.js",
+              "isFolder": false,
+              "children": []
+            },
+            {
+              "id": "16",
+              "name": "NotFound.js",
+              "isFolder": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "17",
+          "name": "routes",
+          "isFolder": true,
+          "children": [
+            {
+              "id": "18",
+              "name": "AppRoutes.js",
+              "isFolder": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "19",
+          "name": "context",
+          "isFolder": true,
+          "children": [
+            {
+              "id": "20",
+              "name": "ThemeContext.js",
+              "isFolder": false,
+              "children": []
+            },
+            {
+              "id": "21",
+              "name": "AuthContext.js",
+              "isFolder": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "22",
+          "name": "hooks",
+          "isFolder": true,
+          "children": [
+            {
+              "id": "23",
+              "name": "useAuth.js",
+              "isFolder": false,
+              "children": []
+            },
+            {
+              "id": "24",
+              "name": "useTheme.js",
+              "isFolder": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "25",
+          "name": "services",
+          "isFolder": true,
+          "children": [
+            {
+              "id": "26",
+              "name": "api.js",
+              "isFolder": false,
+              "children": []
+            },
+            {
+              "id": "27",
+              "name": "authService.js",
+              "isFolder": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "28",
+          "name": "utils",
+          "isFolder": true,
+          "children": [
+            {
+              "id": "29",
+              "name": "helpers.js",
+              "isFolder": false,
+              "children": []
+            },
+            {
+              "id": "30",
+              "name": "validators.js",
+              "isFolder": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "31",
+          "name": "config",
+          "isFolder": true,
+          "children": [
+            {
+              "id": "32",
+              "name": "env.js",
+              "isFolder": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "33",
+          "name": "App.js",
+          "isFolder": false,
+          "children": []
+        },
+        {
+          "id": "34",
+          "name": "index.js",
+          "isFolder": false,
+          "children": []
+        },
+        {
+          "id": "35",
+          "name": "main.css",
+          "isFolder": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "name": ".gitignore",
+      "isFolder": false,
+      "children": []
+    },
+    {
+      "id": "37",
+      "name": "package.json",
+      "isFolder": false,
+      "children": []
+    },
+    {
+      "id": "38",
+      "name": "README.md",
+      "isFolder": false,
+      "children": []
+    }
+  ]
+}
